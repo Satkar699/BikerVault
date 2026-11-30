@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout | BikerVault</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="top">
+
+  <!-- Announcement Bar -->
+  <div class="announcement">
+    Your Ride. Your Vault.
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container header-inner">
+
+      <a href="index.html" class="logo">
+        Biker<span>Vault</span>
+      </a>
+
+      <form class="search" action="products.html">
+        <input type="search" name="search" placeholder="Search motorcycles..." aria-label="Search motorcycles">
+        <button class="btn btn-primary" type="submit">Search</button>
+      </form>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Motorcycles</a></li>
+        </ul>
+      </nav>
+
+      <a href="cart.html" class="cart-link">Cart</a>
+
+    </div>
+  </header>
+
+  <!-- Main Checkout -->
+  <main class="container">
+
+    <h1 class="section-title">Checkout</h1>
+
+    <div class="checkout">
+
+      <!-- Customer Details -->
+      <form action="#">
+
+        <fieldset>
+          <legend>Contact Details</legend>
+
+          <label>Full Name
+            <input type="text" placeholder="Your full name" required>
+          </label>
+
+          <label>Email
+            <input type="email" placeholder="you@example.com" required>
+          </label>
+
+          <label>Phone Number
+            <input type="tel" placeholder="98XXXXXXXX" maxlength="10" required>
+          </label>
+
+        </fieldset>
+
+        <!-- Shipping Address -->
+        <fieldset>
+          <legend>Shipping Address</legend>
+
+          <label>Address
+            <input type="text" placeholder="Street and house number" required>
+          </label>
+
+          <label>City
+            <input type="text" placeholder="Your city" required>
+          </label>
+
+          <label>Province
+            <select required>
+              <option value="">Choose a province</option>
+              <option>Koshi</option>
+              <option>Madhesh</option>
+              <option>Bagmati</option>
+              <option>Gandaki</option>
+              <option>Lumbini</option>
+              <option>Karnali</option>
+              <option>Sudurpashchim</option>
+            </select>
+          </label>
+
+          <label>Postal Code
+            <input type="text" placeholder="44600" required>
+          </label>
+
+        </fieldset>
+
+
+<fieldset>
+  <legend>Payment Method</legend>
+
+  <label>
+    <input type="radio" name="payment" value="esewa" checked>
+    eSewa
+  </label>
+
+  <label>
+    <input type="radio" name="payment" value="khalti">
+    Khalti
+  </label>
+
+  <label>
+    <input type="radio" name="payment" value="card">
+    Card Payment
+  </label>
+
+</fieldset>
+
+      <!-- Order Summary -->
+      <aside class="summary">
+
+        <h2>Your Order</h2>
+
+        <p>
+          <span>Hero XPulse 200 4V Pro x 1</span>
+          <span>Rs. 5,26,900</span>
+        </p>
+
+        <p>
+          <span>Shipping</span>
+          <span>Free</span>
+        </p>
+
+        <p>
+          <span>Discount</span>
+          <span>Rs. 0</span>
+        </p>
+
+        <p class="total">
+          <span>Total</span>
+          <span>Rs. 5,26,900</span>
+        </p>
+
+      </aside>
+
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+
+    <div class="container footer-grid">
+
+      <div>
+        <h3>BikerVault</h3>
+        <p>Your Ride. Your Vault.</p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Motorcycles</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <p class="copyright">
+      &copy; 2026 BikerVault. All Rights Reserved.
+    </p>
+
+  </footer>
+
+</body>
+</html>

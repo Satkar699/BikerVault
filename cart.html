@@ -1,0 +1,158 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cart | BikerVault</title>
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body id="top">
+
+  <!-- Announcement Bar -->
+  <div class="announcement">
+    Your Ride. Your Vault.
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="container header-inner">
+
+      <a href="index.html" class="logo">
+        Biker<span>Vault</span>
+      </a>
+
+      <form class="search" action="products.html">
+        <input type="search" name="search" placeholder="Search motorcycles..." aria-label="Search motorcycles">
+        <button class="btn btn-primary" type="submit">Search</button>
+      </form>
+
+      <nav>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Motorcycles</a></li>
+        </ul>
+      </nav>
+
+      <a href="cart.html" class="cart-link">Cart</a>
+
+    </div>
+  </header>
+
+  <!-- Main Cart -->
+  <main class="container">
+
+    <h1 class="section-title">Shopping Cart</h1>
+
+    <div class="cart">
+
+      <!-- Cart Items -->
+      <section>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Quantity</th>
+                <th>Subtotal</th>
+                <th>Remove</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr>
+                <td>
+                  <div class="cart-item">
+                    <img src="images/xpulse-200-pro.jpg" alt="Hero XPulse 200 4V Pro">
+                    Hero XPulse 200 4V Pro
+                  </div>
+                </td>
+
+                <td>Rs. 5,26,900</td>
+
+                <td>
+                  <input type="number" min="1" value="1" aria-label="Quantity">
+                </td>
+
+                <td>Rs. 5,26,900</td>
+
+                <td>
+                  <button class="btn btn-outline" type="button">X</button>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <form class="coupon" action="cart.html">
+          <input type="text" placeholder="Coupon code" aria-label="Coupon code">
+          <button class="btn btn-primary" type="submit">Apply</button>
+        </form>
+
+      </section>
+
+      <!-- Order Summary -->
+      <aside class="summary">
+
+        <h2>Order Summary</h2>
+
+        <p>
+          <span>Subtotal</span>
+          <span>Rs. 5,26,900</span>
+        </p>
+
+        <p>
+          <span>Shipping</span>
+          <span>Free</span>
+        </p>
+
+        <p>
+          <span>Discount</span>
+          <span>Rs. 0</span>
+        </p>
+
+        <p class="total">
+          <span>Total</span>
+          <span>Rs. 5,26,900</span>
+        </p>
+
+        <a href="checkout.html" class="btn btn-primary">Proceed to Checkout</a>
+
+      </aside>
+
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer>
+
+    <div class="container footer-grid">
+
+      <div>
+        <h3>BikerVault</h3>
+        <p>Your Ride. Your Vault.</p>
+      </div>
+
+      <div>
+        <h3>Quick Links</h3>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Motorcycles</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <p class="copyright">
+      &copy; 2026 BikerVault. All Rights Reserved.
+    </p>
+
+  </footer>
+
+</body>
+</html>
